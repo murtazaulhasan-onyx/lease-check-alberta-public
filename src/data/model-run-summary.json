@@ -1,0 +1,149 @@
+{
+ "source": "eval/results/latest-anthropic-claude-sonnet-5-5-structured.json",
+ "generatedAt": "2026-11-21T05:42:44.729Z",
+ "commit": "01fa48b",
+ "provider": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "promptVariant": "structured",
+ "promptVersion": "prompt-structured-2026-11-20.2",
+ "effort": "medium",
+ "rulesetVersion": "rules-2026-11-20.1",
+ "corpusVersion": "corpus-2026-11-20.1",
+ "retrievalVersion": "bm25-units-xref-defs-v3",
+ "fixtureVersion": "fixtures-2026-11-20.2",
+ "answerKeyFrozen": false,
+ "pricingChecked": "2026-11-20",
+ "runs": [
+  {
+   "mode": "bm25",
+   "correctFlags": 21,
+   "expectedConflicts": 22,
+   "falseAlarms": 0,
+   "agreed": 65,
+   "expectedItems": 67,
+   "failedRuns": 0,
+   "inputTokens": 13573,
+   "outputTokens": 19840,
+   "cacheWriteTokens": 150679,
+   "costUsd": 0.6022,
+   "aiReviews": 11,
+   "meanLatencyMs": 9214,
+   "maxLatencyMs": 18315,
+   "perLease": [
+    {
+     "lease": "L01",
+     "status": "complete",
+     "agreed": 14,
+     "expectedItems": 14,
+     "flags": 0,
+     "expectedConflicts": 0,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L02",
+     "status": "complete",
+     "agreed": 7,
+     "expectedItems": 7,
+     "flags": 2,
+     "expectedConflicts": 2,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L03",
+     "status": "complete",
+     "agreed": 6,
+     "expectedItems": 6,
+     "flags": 3,
+     "expectedConflicts": 3,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L04",
+     "status": "complete",
+     "agreed": 6,
+     "expectedItems": 6,
+     "flags": 3,
+     "expectedConflicts": 3,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L05",
+     "status": "complete",
+     "agreed": 7,
+     "expectedItems": 7,
+     "flags": 3,
+     "expectedConflicts": 3,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L06",
+     "status": "complete",
+     "agreed": 5,
+     "expectedItems": 6,
+     "flags": 3,
+     "expectedConflicts": 3,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L07",
+     "status": "complete",
+     "agreed": 5,
+     "expectedItems": 5,
+     "flags": 3,
+     "expectedConflicts": 3,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L08",
+     "status": "complete",
+     "agreed": 5,
+     "expectedItems": 5,
+     "flags": 2,
+     "expectedConflicts": 2,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L09",
+     "status": "complete",
+     "agreed": 2,
+     "expectedItems": 2,
+     "flags": 0,
+     "expectedConflicts": 0,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L10",
+     "status": "out_of_scope",
+     "agreed": 0,
+     "expectedItems": 0,
+     "flags": 0,
+     "expectedConflicts": 0,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L11",
+     "status": "complete",
+     "agreed": 5,
+     "expectedItems": 5,
+     "flags": 0,
+     "expectedConflicts": 0,
+     "falseAlarms": 0
+    },
+    {
+     "lease": "L12",
+     "status": "complete",
+     "agreed": 3,
+     "expectedItems": 4,
+     "flags": 2,
+     "expectedConflicts": 3,
+     "falseAlarms": 0
+    }
+   ],
+   "discrepancies": [
+    "L06 clause 3 DEP-001: expected no_issue_found, measured no_clear_match",
+    "L12 clause 4 ENT-001: expected potential_conflict, measured none",
+    "L12 clause 4 ENT-001: retrieval miss (RTA-s23 not retrieved)"
+   ]
+  }
+ ]
+}

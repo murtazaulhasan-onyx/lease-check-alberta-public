@@ -1,0 +1,258 @@
+{
+  "note": "Hand annotations for the coverage matrix. 'deterministic' and 'research' statuses are derived from the rule catalog in code and never typed here. These entries add topics, pending work and exclusion reasons. Reviewed: PENDING (Murtaza). Not reviewed by a lawyer.",
+  "topics": {
+    "scope": "Scope and application",
+    "rent": "Rent and rent increases",
+    "deposits": "Security deposits",
+    "entry": "Landlord entry",
+    "repairs": "Repairs and condition",
+    "fees": "Fees",
+    "utilities": "Utilities",
+    "subletting": "Subletting and assignment",
+    "ending": "Ending the tenancy",
+    "general": "General and procedure"
+  },
+  "sections": {
+    "RTA-s1": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "Definitions. Substantive definitions are added to retrieval context automatically."
+    },
+    "RTA-s2": {
+      "topic": "scope",
+      "status": "indexed",
+      "why": "Exclusions drive the deterministic scope screen (pattern-based) that stops or downgrades reviews; no clause-level rule."
+    },
+    "RTA-s3.1": {
+      "topic": "scope",
+      "status": "indexed",
+      "why": "Interaction with another Act; not a lease term."
+    },
+    "RTA-s4": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "Crown bound; not a lease term."
+    },
+    "RTA-s5": {
+      "topic": "ending",
+      "status": "pending",
+      "why": "Landlord termination of periodic tenancies needs prescribed reasons and notice periods (with REG211 s. 2). Candidate rule: clauses giving the landlord termination rights without the Act's reasons or notice."
+    },
+    "RTA-s6": {
+      "topic": "ending",
+      "status": "pending",
+      "why": "As s. 5."
+    },
+    "RTA-s7": {
+      "topic": "ending",
+      "status": "pending",
+      "why": "Weekly tenancy notice periods. Candidate rule alongside END-002 (monthly)."
+    },
+    "RTA-s9": {
+      "topic": "ending",
+      "status": "pending",
+      "why": "Yearly tenancy notice periods; rare in residential leases."
+    },
+    "RTA-s10": {
+      "topic": "ending",
+      "status": "pending",
+      "why": "Form of notice (written, signed, dated). Candidate rule for clauses allowing oral or text-message notice; needs facts about actual notices."
+    },
+    "RTA-s11": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Employee tenancies; narrow."
+    },
+    "RTA-s12": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Condominium conversion; facts outside the lease."
+    },
+    "RTA-s13": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Implied periodic tenancy."
+    },
+    "RTA-s14.1": {
+      "topic": "rent",
+      "status": "pending",
+      "why": "Rent-increase prohibition during a declared emergency; depends on facts outside the lease (whether an order is in force)."
+    },
+    "RTA-s17": {
+      "topic": "general",
+      "status": "pending",
+      "why": "Landlord must give the tenant a copy of a written agreement; depends on events, not lease wording."
+    },
+    "RTA-s18": {
+      "topic": "general",
+      "status": "pending",
+      "why": "Landlord's name and address for service must be provided. Candidate deterministic check: lease names an address for service."
+    },
+    "RTA-s19": {
+      "topic": "deposits",
+      "status": "pending",
+      "why": "Move-in/move-out inspection reports; linked to deposit deductions (s. 46(6)). Candidate rule for clauses waiving inspections."
+    },
+    "RTA-s20": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Time of expiry; supports END rules as context."
+    },
+    "RTA-s21": {
+      "topic": "repairs",
+      "status": "research",
+      "why": "Tenant's covenants (rent, no significant interference, no damage, cleanliness). Clauses expanding tenant obligations need interpretation."
+    },
+    "RTA-s24": {
+      "topic": "general",
+      "status": "pending",
+      "why": "Locks and security devices. Candidate rule for clauses letting the landlord change locks without providing keys."
+    },
+    "RTA-s25": {
+      "topic": "ending",
+      "status": "research",
+      "why": "Prohibition on termination because of complaints; depends on facts and motive."
+    },
+    "RTA-s26": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "Landlord's remedies; procedure."
+    },
+    "RTA-s28": {
+      "topic": "ending",
+      "status": "research",
+      "why": "Termination for landlord's substantial breach; fact-dependent."
+    },
+    "RTA-s29": {
+      "topic": "ending",
+      "status": "research",
+      "why": "Termination for tenant's substantial breach; clauses defining 'substantial breach' broadly need interpretation."
+    },
+    "RTA-s29.1": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Surviving spouse or partner; narrow."
+    },
+    "RTA-s30": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Termination for damage or assault; procedure and facts."
+    },
+    "RTA-s31": {
+      "topic": "general",
+      "status": "research",
+      "why": "Abandoned goods (with REG211 s. 5). Clauses letting the landlord dispose of goods immediately need comparison with the regulation."
+    },
+    "RTA-s44": {
+      "topic": "deposits",
+      "status": "pending",
+      "why": "Deposits held in trust; candidate rule for clauses letting the landlord use the deposit as rent or keep it outside trust."
+    },
+    "RTA-s47": {
+      "topic": "deposits",
+      "status": "indexed",
+      "why": "New landlord's obligations on sale."
+    },
+    "RTA-s47.3": {
+      "topic": "ending",
+      "status": "research",
+      "why": "Early termination for domestic violence; clauses removing this right would conflict with s. 3, but applying it needs facts. Indexed with REG130."
+    },
+    "RTA-s48": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "Court and RTDRS procedure; shown in help links, never concluded."
+    },
+    "RTA-s60": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "Offences; enforcement, not lease terms."
+    },
+    "RTA-s72": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "Transitional."
+    },
+    "REG211-s2": {
+      "topic": "ending",
+      "status": "pending",
+      "why": "Reasons and notice for landlord termination of periodic tenancies (with RTA ss. 5-6)."
+    },
+    "REG211-s4": {
+      "topic": "deposits",
+      "status": "pending",
+      "why": "Inspection report content (with RTA s. 19)."
+    },
+    "REG211-s5": {
+      "topic": "general",
+      "status": "research",
+      "why": "Abandoned goods procedure."
+    },
+    "REG189-s1": {
+      "topic": "scope",
+      "status": "indexed",
+      "why": "Approved hospitals are exempt; the scope screen marks leases mentioning one as uncertain (no conclusions)."
+    },
+    "REG189-s2": {
+      "topic": "subletting",
+      "status": "indexed",
+      "why": "Banff Housing Corporation's own sublet/assignment grounds. The scope screen marks such leases uncertain, so SUB-001 never concludes for them."
+    },
+    "REG191-s1": {
+      "topic": "scope",
+      "status": "indexed",
+      "why": "Subsidized public housing modifies the Act; the scope screen marks such leases uncertain (no conclusions). Rule-level handling of AR 191/2004 is not built."
+    },
+    "REG190-s2": {
+      "topic": "deposits",
+      "status": "indexed",
+      "why": "Sets how the deposit interest rate is calculated; the yearly rate itself is published separately. DEP-005 checks only whether interest is waived."
+    }
+  },
+  "instrumentDefaults": {
+    "REG98": {
+      "topic": "general",
+      "status": "indexed",
+      "why": "RTDRS procedure. Indexed so help text can cite it; never used for conclusions."
+    },
+    "REG130": {
+      "topic": "ending",
+      "status": "indexed",
+      "why": "Domestic-violence certificate procedure; supports research results under RTA s. 47.3."
+    },
+    "REG55": {
+      "topic": "fees",
+      "status": "excluded",
+      "why": "Temporary 2020 rule, no longer in force. Kept for history; never retrieved."
+    }
+  },
+  "topicsWithoutAuthority": [
+    {
+      "topic": "fees",
+      "item": "Late-payment fees",
+      "why": "No current Alberta statute or regulation setting a general limit was found (AR 55/2020 was temporary). Fee clauses are reported as No clear match; outcomes depend on contract law and RTDRS/court decisions (case law not indexed)."
+    },
+    {
+      "topic": "fees",
+      "item": "Move-in incentive repayment",
+      "why": "No specific primary authority; contract law and facts decide."
+    },
+    {
+      "topic": "utilities",
+      "item": "Utilities allocation",
+      "why": "The Act has no utilities-allocation rule; terms are contractual. Minimum housing standards (Public Health Act) are outside this corpus."
+    },
+    {
+      "topic": "general",
+      "item": "Pets",
+      "why": "No pet-specific provision in the Act; condominium bylaws and other laws may apply."
+    }
+  ],
+  "needsQualifiedReview": [
+    "Whether a fee is an unenforceable penalty or a genuine pre-estimate of loss (contract law, case law).",
+    "Whether premises meet minimum housing standards (Public Health Act regulations, inspection facts).",
+    "Whether a landlord's refusal of a sublet is 'reasonable' in the circumstances (s. 22(2)).",
+    "How RTDRS and courts have interpreted any clause (decisions are not indexed).",
+    "Whether an exemption (REG189) or subsidized-housing rule (REG191) applies to particular premises."
+  ]
+}

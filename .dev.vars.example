@@ -1,0 +1,6 @@
+# Copy to .dev.vars for `npm run preview` (Workers runtime locally). Never commit .dev.vars.
+# The Workers runtime is always treated as hosted: "local" is refused and runs as public.
+NEXTJS_ENV=development
+LEASE_CHECK_DEPLOYMENT=public
+LEASE_CHECK_PROVIDER=fixture
+# ANTHROPIC_API_KEY=

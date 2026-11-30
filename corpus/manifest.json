@@ -1,0 +1,123 @@
+{
+  "corpusVersion": "corpus-2026-11-20.1",
+  "retrieved": "2026-11-20",
+  "discovery": "Instruments under the Residential Tenancies Act were enumerated from Alberta Open Government (open.alberta.ca CKAN API, publisher King's Printer) and the official King's Printer consolidations. Source HTML snapshots are in corpus/sources/ with SHA-256 hashes recorded in src/data/corpus.json.",
+  "rights": {
+    "statement": "Alberta King's Printer permits any person to reproduce Alberta's statutes and regulations without seeking permission and without charge, provided due diligence is exercised to ensure the accuracy of the materials produced, and copyright is acknowledged.",
+    "url": "https://kings-printer.alberta.ca/copyright.cfm",
+    "checked": "2026-11-20",
+    "officialNotice": "The official Statutes and Regulations should be consulted for all purposes of interpreting and applying the law."
+  },
+  "instruments": [
+    {
+      "id": "RTA",
+      "file": "r17p1.html",
+      "title": "Residential Tenancies Act",
+      "citation": "SA 2004, c R-17.1",
+      "kind": "legislation",
+      "openGovId": "r17p1",
+      "isbn": "9780779862757",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=r17p1.cfm&leg_type=Acts&isbncln=9780779862757&display=html",
+      "firstPublished": "2004",
+      "scopeRole": "core",
+      "role": "Primary statute for Alberta residential tenancies. Every section is indexed."
+    },
+    {
+      "id": "REG211",
+      "file": "2004_211.html",
+      "title": "Residential Tenancies Ministerial Regulation",
+      "citation": "Alta Reg 211/2004",
+      "kind": "regulation",
+      "openGovId": "2004_211",
+      "isbn": "9780779863686",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2004_211.cfm&leg_type=Regs&isbncln=9780779863686&display=html",
+      "firstPublished": "2004",
+      "scopeRole": "core",
+      "role": "Rent increase frequency, inspections, abandoned goods, deposit trust accounts, notices and forms."
+    },
+    {
+      "id": "REG190",
+      "file": "2004_190.html",
+      "title": "Security Deposit Interest Rate Regulation",
+      "citation": "Alta Reg 190/2004",
+      "kind": "regulation",
+      "openGovId": "2004_190",
+      "isbn": "9780779750269",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2004_190.cfm&leg_type=Regs&isbncln=9780779750269&display=html",
+      "firstPublished": "2004",
+      "scopeRole": "core",
+      "role": "Sets how interest on security deposits is calculated (RTA s. 45). The yearly rate itself is published separately and is not in this corpus."
+    },
+    {
+      "id": "REG189",
+      "file": "2004_189.html",
+      "title": "Residential Tenancies Exemption Regulation",
+      "citation": "Alta Reg 189/2004",
+      "kind": "regulation",
+      "openGovId": "2004_189",
+      "isbn": "9780779859733",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2004_189.cfm&leg_type=Regs&isbncln=9780779859733&display=html",
+      "firstPublished": "2004",
+      "scopeRole": "scope",
+      "role": "Premises exempted from the Act. Used for scope screening and research results only."
+    },
+    {
+      "id": "REG191",
+      "file": "2004_191.html",
+      "title": "Subsidized Public Housing Regulation",
+      "citation": "Alta Reg 191/2004",
+      "kind": "regulation",
+      "openGovId": "2004_191",
+      "isbn": "9780779837151",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2004_191.cfm&leg_type=Regs&isbncln=9780779837151&display=html",
+      "firstPublished": "2004",
+      "scopeRole": "scope",
+      "role": "Modifies the Act for subsidized public housing. Leases for such housing get no automated conclusions (scope uncertain); indexed for research."
+    },
+    {
+      "id": "REG98",
+      "file": "2006_098.html",
+      "title": "Residential Tenancy Dispute Resolution Service Regulation",
+      "citation": "Alta Reg 98/2006",
+      "kind": "regulation",
+      "openGovId": "2006_098",
+      "isbn": "9780779842490",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2006_098.cfm&leg_type=Regs&isbncln=9780779842490&display=html",
+      "firstPublished": "2006",
+      "scopeRole": "procedural",
+      "role": "Dispute resolution procedure (RTDRS). Not a lease-term rule; indexed so help links can cite it, never used for conclusions."
+    },
+    {
+      "id": "REG130",
+      "file": "2016_130.html",
+      "title": "Termination of Tenancy (Domestic Violence) Regulation",
+      "citation": "Alta Reg 130/2016",
+      "kind": "regulation",
+      "openGovId": "2016_130",
+      "isbn": "9780779832774",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2016_130.cfm&leg_type=Regs&isbncln=9780779832774&display=html",
+      "firstPublished": "2016",
+      "scopeRole": "procedural",
+      "role": "Early termination for domestic violence (RTA s. 47.4). Indexed for research results; no automated check."
+    },
+    {
+      "id": "REG55",
+      "file": "2020_055.html",
+      "title": "Late Payment Fees and Penalties Regulation",
+      "citation": "Alta Reg 55/2020",
+      "kind": "regulation",
+      "openGovId": "2020_055",
+      "isbn": "9780779816958",
+      "url": "https://kings-printer.alberta.ca/1266.cfm?page=2020_055.cfm&leg_type=Regs&isbncln=9780779816958&display=html",
+      "firstPublished": "2020",
+      "scopeRole": "historical",
+      "role": "Temporary COVID-19 rule (April 1 – June 30, 2020). Historical only: never retrieved for a review and never used for conclusions."
+    }
+  ],
+  "excluded": [
+    { "title": "Mobile Home Sites Tenancies Act, SA 2004, c M-20 (and regulations)", "reason": "Different statute for mobile home sites, which RTA s. 2(2) excludes. Out of the declared scope; the scope screen stops such reviews." },
+    { "title": "Minimum Housing and Health Standards (Public Health Act)", "reason": "Repair and habitability standards under a different statute. Whether premises meet them depends on facts no lease text can show. Linked as guidance for repair clauses; not indexed." },
+    { "title": "RTDRS and court decisions", "reason": "Decisions are persuasive and fact-specific; no decision corpus with verified reproduction rights was assembled. Interpretation questions are reported as research results that need qualified review." },
+    { "title": "CPLEA / LandlordAndTenant.org and Government of Alberta guidance", "reason": "Explanatory guidance, not law. Summarized and linked, not reproduced, because reproduction terms were not confirmed." }
+  ]
+}

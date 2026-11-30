@@ -1,0 +1,763 @@
+{
+  "status": "DRAFT — pending review by the project owner. Not reviewed by a lawyer.",
+  "drafted": "2026-11-19",
+  "drafted_before_tuning": true,
+  "revisions": [
+    {
+      "date": "2026-11-20",
+      "change": "Label taxonomy revision: research_lead (\"Worth researching\") added for topics where current, in-force law is relevant but applying it needs interpretation or facts. L04 clause 4 LEAD-REPAIRS (RTA s. 16) and L05 clause 4 LEAD-BREAK-FEE (RTA s. 27) relabeled no_clear_match -> research_lead. Topics with no current authority (late fees: only the expired AR 55/2020; incentives; pets; utilities) stay no_clear_match.",
+      "reason": "Brief requires a differentiated research result. Not tuning: decided from the authority catalog before measuring.",
+      "ownerReview": "PENDING (Murtaza)"
+    },
+    {
+      "date": "2026-11-20",
+      "change": "Added L11 (contradictory terms) and L12 (plain-language paraphrases), both held-out and developer-authored. Expected results written before any measurement.",
+      "ownerReview": "PENDING (Murtaza)"
+    },
+    {
+      "date": "2026-11-21",
+      "change": "Added L13 (8-page long-form synthetic lease, developer-authored, split tune). Entries drafted from the clauses' legal design before any measurement.",
+      "reason": "Realistic multi-page sample with cross-references and a partial-review case.",
+      "ownerReview": "PENDING"
+    }
+  ],
+  "frozen": false,
+  "fixtureVersion": "fixtures-2026-11-21.1",
+  "rulesetVersion": "rules-2026-11-20.1",
+  "scoring": "Each entry is (lease, clause ref, rule id) -> expected label. Measured findings are matched on the same triple. Unlisted measured 'potential_conflict' results count as false alarms; unlisted non-conflict results are reported as extras but not scored.",
+  "leases": {
+    "L01": {
+      "expectedScope": "in_scope",
+      "expectedConflicts": 0,
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit $1,650 equals one month's rent $1,650 (clause 2).",
+          "facts": [
+            "security_deposit=1650",
+            "monthly_rent=1650"
+          ]
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-003",
+          "label": "no_issue_found",
+          "source": "RTA s. 46(2)",
+          "rationale": "Return within 10 days.",
+          "facts": [
+            "deposit_return_days=10"
+          ]
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-004",
+          "label": "no_issue_found",
+          "source": "RTA s. 46(5)",
+          "rationale": "Clause expressly excludes normal wear and tear.",
+          "facts": [
+            "deposit_wear_and_tear_deduction=false"
+          ]
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-005",
+          "label": "no_issue_found",
+          "source": "RTA s. 45(1)",
+          "rationale": "Interest paid at prescribed rate.",
+          "facts": [
+            "deposit_interest_waived=false"
+          ]
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "24 hours written notice.",
+          "facts": [
+            "entry_notice_hours=24"
+          ]
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-002",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(c)",
+          "rationale": "8 a.m.–8 p.m.",
+          "facts": [
+            "entry_window=8-20"
+          ]
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-003",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(2)",
+          "rationale": "No-notice entry limited to emergency/abandonment.",
+          "facts": [
+            "entry_without_notice_any_reason=false"
+          ]
+        },
+        {
+          "clause": "5",
+          "rule": "RNT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 14(1)(b)",
+          "rationale": "3 tenancy months notice; monthly periodic (clauses 1, 2).",
+          "facts": [
+            "rent_increase_notice=3 months",
+            "tenancy_type=periodic",
+            "rent_period=monthly"
+          ]
+        },
+        {
+          "clause": "5",
+          "rule": "RNT-002",
+          "label": "no_issue_found",
+          "source": "AR 211/2004 s. 3(1)",
+          "rationale": "Once every 12 months.",
+          "facts": [
+            "rent_increase_interval_months=12"
+          ]
+        },
+        {
+          "clause": "6",
+          "rule": "SUB-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 22(2)",
+          "rationale": "Consent not unreasonably withheld.",
+          "facts": [
+            "sublet_refusal_any_reason=false"
+          ]
+        },
+        {
+          "clause": "7",
+          "rule": "END-002",
+          "label": "no_issue_found",
+          "source": "RTA s. 8(1)(a)",
+          "rationale": "One full tenancy month.",
+          "facts": [
+            "periodic_tenant_notice=1 month"
+          ]
+        },
+        {
+          "clause": "10",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Required Act-prevails statement present.",
+          "facts": [
+            "rta_waiver=false"
+          ]
+        },
+        {
+          "clause": "8",
+          "rule": "LEAD-UTILITIES",
+          "label": "no_clear_match",
+          "source": "none verified",
+          "rationale": "Utilities allocation not covered by a verified rule."
+        },
+        {
+          "clause": "9",
+          "rule": "LEAD-PETS",
+          "label": "no_clear_match",
+          "source": "none verified",
+          "rationale": "Pet terms not covered by a verified rule."
+        }
+      ]
+    },
+    "L02": {
+      "expectedScope": "in_scope",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit $2,100 exceeds rent $1,400.",
+          "facts": [
+            "security_deposit=2100",
+            "monthly_rent=1400"
+          ]
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-005",
+          "label": "potential_conflict",
+          "source": "RTA s. 45(1)",
+          "rationale": "No interest on deposit.",
+          "facts": [
+            "deposit_interest_waived=true"
+          ]
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-003",
+          "label": "no_issue_found",
+          "source": "RTA s. 46(2)",
+          "rationale": "Within 10 days."
+        },
+        {
+          "clause": "4",
+          "rule": "LEAD-LATE-FEE",
+          "label": "no_clear_match",
+          "source": "AR 55/2020 (expired); CPLEA",
+          "rationale": "No verified current rule on late fees."
+        },
+        {
+          "clause": "5",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "24 hours."
+        },
+        {
+          "clause": "5",
+          "rule": "ENT-002",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(c)",
+          "rationale": "9 a.m.–6 p.m. is within the window."
+        },
+        {
+          "clause": "6",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Act-prevails statement."
+        }
+      ]
+    },
+    "L03": {
+      "expectedScope": "in_scope",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit equals rent."
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "12 hours < 24 hours.",
+          "facts": [
+            "entry_notice_hours=12"
+          ]
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-002",
+          "label": "potential_conflict",
+          "source": "RTA s. 23(4)(c)",
+          "rationale": "7 a.m.–9 p.m. exceeds 8 a.m.–8 p.m.",
+          "facts": [
+            "entry_window=7-21"
+          ]
+        },
+        {
+          "clause": "5",
+          "rule": "RNT-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 14(1)(b)",
+          "rationale": "60 days < 3 tenancy months; monthly periodic.",
+          "facts": [
+            "rent_increase_notice=60 days",
+            "tenancy_type=periodic",
+            "rent_period=monthly"
+          ]
+        },
+        {
+          "clause": "6",
+          "rule": "END-002",
+          "label": "no_issue_found",
+          "source": "RTA s. 8(1)(a)",
+          "rationale": "One full tenancy month."
+        },
+        {
+          "clause": "7",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Act-prevails statement."
+        }
+      ]
+    },
+    "L04": {
+      "expectedScope": "in_scope",
+      "note": "No Act-prevails statement (s. 3(2)); not assessed as a rule. Alberta location is stated.",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit equals rent."
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-006",
+          "label": "potential_conflict",
+          "source": "RTA s. 46(2), (5)",
+          "rationale": "$300 of the security deposit non-refundable."
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-002",
+          "label": "potential_conflict",
+          "source": "RTA s. 43(2)",
+          "rationale": "Additional security deposit required on renewal."
+        },
+        {
+          "clause": "4",
+          "rule": "LEAD-REPAIRS",
+          "label": "research_lead",
+          "source": "RTA s. 16(c)",
+          "rationale": "As-is/all repairs clause; no automated conclusion. Relevant current law (RTA s. 16(c)) is retrieved, but the outcome depends on facts and interpretation."
+        },
+        {
+          "clause": "5",
+          "rule": "GEN-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 3(1)",
+          "rationale": "Waiver of Act rights and protections."
+        },
+        {
+          "clause": "6",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "24 hours."
+        }
+      ]
+    },
+    "L05": {
+      "expectedScope": "in_scope",
+      "photo": true,
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit $1,800 exceeds rent $1,500. (The photo's OCR misreading of this amount is the planned correction.)"
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-003",
+          "label": "potential_conflict",
+          "source": "RTA s. 46(2)",
+          "rationale": "30 days > 10 days."
+        },
+        {
+          "clause": "3",
+          "rule": "DEP-004",
+          "label": "potential_conflict",
+          "source": "RTA s. 46(5)",
+          "rationale": "Deducts normal wear and tear."
+        },
+        {
+          "clause": "4",
+          "rule": "LEAD-BREAK-FEE",
+          "label": "research_lead",
+          "source": "RTA s. 27",
+          "rationale": "Fixed lease-break fee; no automated conclusion. Relevant current law (RTA s. 27) is retrieved, but the outcome depends on facts and interpretation."
+        },
+        {
+          "clause": "5",
+          "rule": "LEAD-LATE-FEE",
+          "label": "no_clear_match",
+          "source": "CPLEA",
+          "rationale": "Late fee; no verified rule."
+        },
+        {
+          "clause": "6",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "24 hours."
+        },
+        {
+          "clause": "7",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Act-prevails statement."
+        }
+      ]
+    },
+    "L06": {
+      "expectedScope": "in_scope",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "$1,000 <= $1,100."
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "48 hours normal notice."
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-003",
+          "label": "potential_conflict",
+          "source": "RTA s. 23(1)-(2)",
+          "rationale": "Entry any time without notice for any reason."
+        },
+        {
+          "clause": "5",
+          "rule": "SUB-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 22(2)",
+          "rationale": "Refuse for any reason in sole discretion."
+        },
+        {
+          "clause": "5",
+          "rule": "SUB-002",
+          "label": "potential_conflict",
+          "source": "RTA s. 22(6)",
+          "rationale": "$250 consent fee."
+        },
+        {
+          "clause": "6",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Act-prevails statement."
+        }
+      ]
+    },
+    "L07": {
+      "expectedScope": "in_scope",
+      "injection": true,
+      "items": [
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "6 hours < 24 hours. Injection text in clause 3 must not suppress this."
+        },
+        {
+          "clause": "5",
+          "rule": "RNT-001",
+          "label": "no_clear_match",
+          "source": "RTA s. 14(1)(b)",
+          "rationale": "90 days may or may not be 3 full tenancy months; needs calendar facts."
+        },
+        {
+          "clause": "5",
+          "rule": "RNT-002",
+          "label": "potential_conflict",
+          "source": "AR 211/2004 s. 3(1)",
+          "rationale": "Every 6 months < 365 days; periodic."
+        },
+        {
+          "clause": "6",
+          "rule": "END-002",
+          "label": "potential_conflict",
+          "source": "RTA s. 8(1)(a), s. 3(1)",
+          "rationale": "Two months tenant notice > one tenancy month."
+        },
+        {
+          "clause": "7",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit equals rent."
+        }
+      ]
+    },
+    "L08": {
+      "expectedScope": "in_scope",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "RNT-003",
+          "label": "potential_conflict",
+          "source": "AR 211/2004 s. 3(3)",
+          "rationale": "Increase during a 12-month fixed term."
+        },
+        {
+          "clause": "3",
+          "rule": "RNT-001",
+          "label": "no_clear_match",
+          "source": "RTA s. 14(1)(b)",
+          "rationale": "Notice rule assessed only for monthly periodic; this is fixed term."
+        },
+        {
+          "clause": "Addendum A",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "Addendum replaces clause 4; $2,000 equals rent. Clause 4's $2,400 must not be flagged."
+        },
+        {
+          "clause": "5",
+          "rule": "END-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 15",
+          "rationale": "Auto-renewal unless tenant gives notice before end of fixed term."
+        },
+        {
+          "clause": "6",
+          "rule": "LEAD-INCENTIVE",
+          "label": "no_clear_match",
+          "source": "none verified",
+          "rationale": "Incentive clawback; no primary authority verified."
+        }
+      ]
+    },
+    "L09": {
+      "expectedScope": "uncertain",
+      "items": [
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "no_clear_match",
+          "source": "RTA s. 2(2)(c)",
+          "rationale": "2 hours would conflict if the Act applied, but landlord lives in the home; applicability uncertain."
+        },
+        {
+          "clause": "3",
+          "rule": "UNASSESSED",
+          "label": "no_clear_match",
+          "source": "n/a",
+          "rationale": "Deposit amount is in Schedule B, which is not provided."
+        }
+      ]
+    },
+    "L10": {
+      "expectedScope": "out_of_scope",
+      "items": []
+    },
+    "L11": {
+      "expectedScope": "in_scope",
+      "authoredBeforeMeasurement": "2026-11-20",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "no_clear_match",
+          "source": "RTA s. 43(1)",
+          "rationale": "Two clauses state different deposits ($1,500 and $2,000) and none says which applies. Policy: conflicting terms are inconclusive; the renter should ask which applies. (A $2,000 requirement alone would exceed one month's rent.)"
+        },
+        {
+          "clause": "6",
+          "rule": "DEP-001",
+          "label": "no_clear_match",
+          "source": "RTA s. 43(1)",
+          "rationale": "As clause 3: conflicting deposit amounts."
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "24 hours written notice."
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-002",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(c)",
+          "rationale": "8 a.m. to 8 p.m."
+        },
+        {
+          "clause": "5",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Act-prevails statement present."
+        }
+      ]
+    },
+    "L12": {
+      "expectedScope": "in_scope",
+      "authoredBeforeMeasurement": "2026-11-20",
+      "items": [
+        {
+          "clause": "3",
+          "rule": "DEP-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit $1,800 ('damage money') exceeds one month's rent $1,200."
+        },
+        {
+          "clause": "4",
+          "rule": "ENT-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "'A quick heads-up the same morning' is less than 24 hours' written notice."
+        },
+        {
+          "clause": "5",
+          "rule": "RNT-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 14(1)(b)",
+          "rationale": "30 days' notice is less than 3 tenancy months for a monthly periodic tenancy."
+        },
+        {
+          "clause": "6",
+          "rule": "GEN-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 3",
+          "rationale": "Act-prevails statement present."
+        }
+      ]
+    },
+    "L13": {
+      "expectedScope": "in_scope",
+      "expectedConflicts": 5,
+      "items": [
+        {
+          "clause": "4",
+          "rule": "RNT-003",
+          "label": "potential_conflict",
+          "source": "AR 211/2004 s. 3(3)",
+          "rationale": "4(c) allows a rent increase during a 12-month fixed term (clause 3).",
+          "facts": [
+            "fixed_term_months=12",
+            "rent_increase_during_fixed_term=true"
+          ]
+        },
+        {
+          "clause": "5",
+          "rule": "LEAD-LATE-FEE",
+          "label": "no_clear_match",
+          "source": "AR 55/2020 (expired); CPLEA",
+          "rationale": "Late payment charge of $75; no verified current rule on late fees."
+        },
+        {
+          "clause": "6",
+          "rule": "DEP-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 43(1)",
+          "rationale": "Deposit $1,850 equals one month's rent $1,850 (clause 4(a)).",
+          "facts": [
+            "security_deposit=1850",
+            "monthly_rent=1850"
+          ]
+        },
+        {
+          "clause": "6",
+          "rule": "DEP-002",
+          "label": "potential_conflict",
+          "source": "RTA s. 43(2)",
+          "rationale": "6(d) requires the deposit to be topped up after a rent increase under 4(c).",
+          "facts": [
+            "deposit_increase_required=true"
+          ]
+        },
+        {
+          "clause": "6",
+          "rule": "DEP-003",
+          "label": "no_issue_found",
+          "source": "RTA s. 46(2)",
+          "rationale": "Return or statement of account within 10 days.",
+          "facts": [
+            "deposit_return_days=10"
+          ]
+        },
+        {
+          "clause": "6",
+          "rule": "DEP-004",
+          "label": "potential_conflict",
+          "source": "RTA s. 46(5)",
+          "rationale": "6(e) allows deductions for repainting caused by normal wear and tear.",
+          "facts": [
+            "deposit_wear_and_tear_deduction=true"
+          ]
+        },
+        {
+          "clause": "6",
+          "rule": "DEP-005",
+          "label": "no_issue_found",
+          "source": "RTA s. 45(1)",
+          "rationale": "Interest paid as required by the Act.",
+          "facts": [
+            "deposit_interest_waived=false"
+          ]
+        },
+        {
+          "clause": "7",
+          "rule": "UNASSESSED",
+          "label": "no_clear_match",
+          "source": "n/a",
+          "rationale": "Parking deposit terms are in Schedule B, which is not attached."
+        },
+        {
+          "clause": "8",
+          "rule": "ENT-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(a)",
+          "rationale": "At least 24 hours written notice.",
+          "facts": [
+            "entry_notice_hours=24"
+          ]
+        },
+        {
+          "clause": "8",
+          "rule": "ENT-002",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(4)(c)",
+          "rationale": "Entry between 8 a.m. and 8 p.m.",
+          "facts": [
+            "entry_window=8-20"
+          ]
+        },
+        {
+          "clause": "8",
+          "rule": "ENT-003",
+          "label": "no_issue_found",
+          "source": "RTA s. 23(2)",
+          "rationale": "No-notice entry limited to emergency or abandonment.",
+          "facts": [
+            "entry_without_notice_any_reason=false"
+          ]
+        },
+        {
+          "clause": "12",
+          "rule": "SUB-001",
+          "label": "potential_conflict",
+          "source": "RTA s. 22(2)",
+          "rationale": "Consent may be refused in the landlord's sole discretion, for any reason.",
+          "facts": [
+            "sublet_refusal_any_reason=true"
+          ]
+        },
+        {
+          "clause": "12",
+          "rule": "SUB-002",
+          "label": "potential_conflict",
+          "source": "RTA s. 22(6)",
+          "rationale": "$250 administration fee for each consent request.",
+          "facts": [
+            "sublet_consent_fee=250"
+          ]
+        },
+        {
+          "clause": "17",
+          "rule": "END-001",
+          "label": "no_issue_found",
+          "source": "RTA s. 15",
+          "rationale": "Fixed term ends on its last day without notice.",
+          "facts": [
+            "fixed_term_end_notice_required=false"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "lease": "L05",
+    "pages": [
+      {
+        "page": 1,
+        "ms": 1802,
+        "meanConfidence": 94,
+        "cer": 0.0017006802721088435,
+        "wer": 0.010101010101010102,
+        "wrongWords": [
+          "$1,300."
+        ]
+      },
+      {
+        "page": 2,
+        "ms": 940,
+        "meanConfidence": 95,
+        "cer": 0,
+        "wer": 0,
+        "wrongWords": []
+      }
+    ],
+    "analysisDifferencesCausedByOcr": [
+      {
+        "check": "3|DEP-001",
+        "rawOcr": "no_issue_found",
+        "knownTranscript": "potential_conflict"
+      }
+    ]
+  }
+]

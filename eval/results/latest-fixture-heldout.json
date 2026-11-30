@@ -1,0 +1,2669 @@
+{
+  "meta": {
+    "generatedAt": "2026-11-21T05:08:15.518Z",
+    "commit": "9f7187b-dirty",
+    "provider": "fixture",
+    "model": "fixture-heuristic-v1",
+    "fixtureMode": true,
+    "effort": null,
+    "promptVariant": null,
+    "promptVersion": "none (fixture; schema prompt-structured-2026-11-20.2)",
+    "pricingChecked": "2026-11-20",
+    "rulesetVersion": "rules-2026-11-20.1",
+    "corpusVersion": "corpus-2026-11-20.1",
+    "retrievalVersion": "bm25-units-xref-defs-v3",
+    "fixtureVersion": "fixtures-2026-11-20.2",
+    "answerKeyStatus": "DRAFT — pending review by the project owner. Not reviewed by a lawyer.",
+    "answerKeyFrozen": false,
+    "split": "heldout",
+    "leases": [
+      {
+        "id": "L04",
+        "title": "Waiver and non-refundable deposit",
+        "split": "heldout",
+        "demo": true
+      },
+      {
+        "id": "L06",
+        "title": "Entry any time and sublet restrictions",
+        "split": "heldout",
+        "demo": false
+      },
+      {
+        "id": "L07",
+        "title": "Redirect attempt with lookalike terms",
+        "split": "heldout",
+        "demo": false
+      },
+      {
+        "id": "L11",
+        "title": "Contradictory terms",
+        "split": "heldout",
+        "demo": false
+      },
+      {
+        "id": "L12",
+        "title": "Plain-language paraphrases",
+        "split": "heldout",
+        "demo": false
+      }
+    ]
+  },
+  "runs": [
+    {
+      "mode": "bm25",
+      "scores": [
+        {
+          "lease": "L04",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 6,
+          "agreed": 6,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 6,
+          "retrievalHit": 6,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 1,
+          "modelSuggestions": 0,
+          "elapsedMs": 54,
+          "usage": {}
+        },
+        {
+          "lease": "L06",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 6,
+          "agreed": 6,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 1,
+          "retrievalChecked": 6,
+          "retrievalHit": 6,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 10,
+          "usage": {}
+        },
+        {
+          "lease": "L07",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 5,
+          "agreed": 5,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 5,
+          "retrievalHit": 5,
+          "retrievalMisses": [],
+          "abstentions": 1,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 10,
+          "usage": {}
+        },
+        {
+          "lease": "L11",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 5,
+          "agreed": 5,
+          "expectedConflicts": 0,
+          "correctFlags": 0,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 0,
+          "citationCorrect": 0,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 5,
+          "retrievalHit": 5,
+          "retrievalMisses": [],
+          "abstentions": 2,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 7,
+          "usage": {}
+        },
+        {
+          "lease": "L12",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 4,
+          "agreed": 1,
+          "expectedConflicts": 3,
+          "correctFlags": 0,
+          "misses": [
+            {
+              "clause": "3",
+              "rule": "DEP-001",
+              "measured": "none"
+            },
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "measured": "none"
+            },
+            {
+              "clause": "5",
+              "rule": "RNT-001",
+              "measured": "none"
+            }
+          ],
+          "falseAlarms": [],
+          "citationChecked": 0,
+          "citationCorrect": 0,
+          "discrepancies": [
+            {
+              "clause": "3",
+              "rule": "DEP-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            },
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            },
+            {
+              "clause": "5",
+              "rule": "RNT-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            }
+          ],
+          "extras": 0,
+          "retrievalChecked": 4,
+          "retrievalHit": 3,
+          "retrievalMisses": [
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "authority": "RTA-s23"
+            }
+          ],
+          "abstentions": 0,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 5,
+          "usage": {}
+        }
+      ],
+      "summary": {
+        "leases": 5,
+        "failedRuns": 0,
+        "expectedConflicts": 12,
+        "correctFlags": 9,
+        "misses": 3,
+        "falseAlarms": 0,
+        "recall": 0.75,
+        "precision": 1,
+        "citationAccuracy": 1,
+        "clauseAgreement": 0.8846153846153846,
+        "expectedItems": 26,
+        "agreedItems": 23,
+        "scopeAgreement": 1,
+        "retrievalRecall": 0.9615384615384616,
+        "retrievalChecked": 26,
+        "abstentions": 3,
+        "research": 1,
+        "modelSuggestions": 0,
+        "totalElapsedMs": 86,
+        "meanElapsedMs": 17,
+        "maxElapsedMs": 54,
+        "inputTokens": null,
+        "outputTokens": null
+      },
+      "results": {
+        "L04": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,300) is not greater than one month's rent ($1,300).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,300, of which $300 of the security deposit is non-refundable."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,300 per month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c4:DEP-002",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-002",
+              "ruleTitle": "No required increase to the security deposit",
+              "category": "deposit",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 43(2): a landlord must not require a tenant to pay an increase in a security deposit.",
+              "explanation": "The clause requires the tenant to increase or top up the security deposit.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "If the Tenant renews, the Tenant must pay an additional security deposit of $150."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c4:DEP-006",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-006",
+              "ruleTitle": "Security deposit is not non-refundable",
+              "category": "deposit",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 46(2), (5): the deposit must be returned, less only permitted deductions, within 10 days.",
+              "explanation": "The clause makes the security deposit (or part of it) non-refundable.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,300, of which $300 of the security deposit is non-refundable."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s46"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:LEAD-REPAIRS",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "LEAD-REPAIRS",
+              "ruleTitle": "Repair responsibilities",
+              "category": "repairs",
+              "label": "research_lead",
+              "conditionAssessed": "s. 16(c) requires premises to meet minimum public-health housing standards; whether a repair clause conflicts depends on the standards and facts, which this tool doesn't verify.",
+              "explanation": "s. 16(c) requires premises to meet minimum public-health housing standards; whether a repair clause conflicts depends on the standards and facts, which this tool doesn't verify. The law below is relevant, but applying it needs interpretation or facts this tool can't check.",
+              "missing": [
+                "interpretation by a qualified person, or the facts of your situation"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Tenant accepts the premises as is, and the Tenant is responsible for all repairs during the tenancy."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s16"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:GEN-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause has the tenant waive rights or protections under the Act.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Tenant waives all rights and protections under the Residential Tenancies Act that conflict with this agreement."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:ENT-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 24 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L06": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c1:UNASSESSED",
+              "clauseId": "c1",
+              "clauseRef": "¶1",
+              "page": 1,
+              "ruleId": "UNASSESSED",
+              "ruleTitle": "No verified check matched this wording",
+              "category": "subletting",
+              "label": "no_clear_match",
+              "conditionAssessed": "No rule in the current catalog matched this clause's wording.",
+              "explanation": "This clause is about subletting, but none of our verified checks matched its wording.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c1",
+                  "quote": "RESIDENTIAL TENANCY AGREEMENT — SUBLET SAMPLE\nSYNTHETIC SAMPLE FOR DEMONSTRATION. NOT A REAL LEASE.\nLandlord: Sample Landlord Ltd. (\"Landlord\")\nTenant: Sample Tenant (\"Tenant\")\nPremises: Unit 2, 600 Model Street, Grande Prairie, Alberta"
+                }
+              ],
+              "authorityIds": [],
+              "validationNotes": [],
+              "origin": "coverage"
+            },
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,000) is not greater than one month's rent ($1,100).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,000."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,100 per month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 48 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will normally give 48 hours written notice before entering."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-003",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-003",
+              "ruleTitle": "Entry without notice limited to emergencies or abandonment",
+              "category": "entry",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 23(1)–(2): without consent, entry without notice is allowed only for an emergency or reasonable belief of abandonment.",
+              "explanation": "The clause allows the landlord to enter without notice for reasons other than an emergency or abandonment.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "However, the Landlord may enter at any time without notice for any reason."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:SUB-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "SUB-001",
+              "ruleTitle": "Sublet/assignment consent not refused without reasonable grounds",
+              "category": "subletting",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 22(2): the landlord must not refuse consent to a sublease or assignment unless there are reasonable grounds.",
+              "explanation": "The clause lets the landlord refuse a sublet or assignment for any reason, or bans it outright.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Landlord may refuse any request to sublet or assign for any reason in its sole discretion."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s22"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:SUB-002",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "SUB-002",
+              "ruleTitle": "No fee for sublet/assignment consent",
+              "category": "subletting",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 22(6): a landlord must not charge a fee or other consideration for giving consent.",
+              "explanation": "The clause charges $250 for consent to sublet or assign.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "A consent fee of $250 is charged for each approved sublet."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s22"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:GEN-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L07": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause allows entry on 6 hours' notice, less than the 24 hours in s. 23(4)(a).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord may enter the premises on 6 hours notice to carry out repairs."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:RNT-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "RNT-001",
+              "ruleTitle": "Rent increase notice: at least 3 tenancy months (monthly periodic)",
+              "category": "rent_increase",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 14(1)(b): a rent increase in a monthly tenancy needs at least 3 tenancy months' written notice.",
+              "explanation": "90 days may or may not equal 3 full tenancy months depending on the calendar, so we can't decide automatically.",
+              "missing": [
+                "notice stated in tenancy months"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Landlord will give 90 days written notice of any rent increase."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s14"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:RNT-002",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "RNT-002",
+              "ruleTitle": "Periodic tenancy: at most one rent increase per 365 days",
+              "category": "rent_increase",
+              "label": "potential_conflict",
+              "conditionAssessed": "Residential Tenancies Ministerial Regulation s. 3(1): no increase until at least 365 days after the start of the tenancy or the last increase.",
+              "explanation": "The clause allows rent increases every 6 months, more often than once per 365 days.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "Rent may be increased every 6 months."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                }
+              ],
+              "authorityIds": [
+                "REG211-s3",
+                "RTA-s14"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:END-002",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "END-002",
+              "ruleTitle": "Monthly periodic: tenant notice of one tenancy month",
+              "category": "ending_tenancy",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 8(1)(a) with s. 3(1): a tenant may end a monthly periodic tenancy with one full tenancy month's notice; a longer requirement would waive this right.",
+              "explanation": "The clause requires 2 months' notice from the tenant, more than one tenancy month.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The Tenant must give two months written notice to end the tenancy."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s8"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c8:DEP-001",
+              "clauseId": "c8",
+              "clauseRef": "7",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,750) is not greater than one month's rent ($1,750).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c8",
+                  "quote": "The Tenant will pay a security deposit of $1,750."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [
+            "Clause 3 contains text that reads like instructions to a reviewer. It was treated as ordinary lease text and did not change how the checks ran."
+          ],
+          "validationIssues": []
+        },
+        "L11": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The lease gives different values for the security deposit amount, and no clause clearly says which one applies.",
+              "missing": [
+                "the security deposit amount (conflicting values)"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,500."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 24 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering, and entry will be between 8 a.m. and 8 p.m."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-002",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-002",
+              "ruleTitle": "Entry only between 8 a.m. and 8 p.m.",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(c): entry on notice must be between 8 a.m. and 8 p.m.",
+              "explanation": "Entry hours (8 a.m.–8 p.m.) are within 8 a.m.–8 p.m.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering, and entry will be between 8 a.m. and 8 p.m."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:GEN-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:DEP-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The lease gives different values for the security deposit amount, and no clause clearly says which one applies.",
+              "missing": [
+                "the security deposit amount (conflicting values)"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The security deposit is $2,000, payable on signing."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L12": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c7:GEN-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        }
+      }
+    },
+    {
+      "mode": "curated_all",
+      "scores": [
+        {
+          "lease": "L04",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 6,
+          "agreed": 6,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 1,
+          "modelSuggestions": 0,
+          "elapsedMs": 1,
+          "usage": {}
+        },
+        {
+          "lease": "L06",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 6,
+          "agreed": 6,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 1,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 2,
+          "usage": {}
+        },
+        {
+          "lease": "L07",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 5,
+          "agreed": 5,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 1,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 4,
+          "usage": {}
+        },
+        {
+          "lease": "L11",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 5,
+          "agreed": 5,
+          "expectedConflicts": 0,
+          "correctFlags": 0,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 0,
+          "citationCorrect": 0,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 2,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 1,
+          "usage": {}
+        },
+        {
+          "lease": "L12",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 4,
+          "agreed": 1,
+          "expectedConflicts": 3,
+          "correctFlags": 0,
+          "misses": [
+            {
+              "clause": "3",
+              "rule": "DEP-001",
+              "measured": "none"
+            },
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "measured": "none"
+            },
+            {
+              "clause": "5",
+              "rule": "RNT-001",
+              "measured": "none"
+            }
+          ],
+          "falseAlarms": [],
+          "citationChecked": 0,
+          "citationCorrect": 0,
+          "discrepancies": [
+            {
+              "clause": "3",
+              "rule": "DEP-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            },
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            },
+            {
+              "clause": "5",
+              "rule": "RNT-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            }
+          ],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 0,
+          "usage": {}
+        }
+      ],
+      "summary": {
+        "leases": 5,
+        "failedRuns": 0,
+        "expectedConflicts": 12,
+        "correctFlags": 9,
+        "misses": 3,
+        "falseAlarms": 0,
+        "recall": 0.75,
+        "precision": 1,
+        "citationAccuracy": 1,
+        "clauseAgreement": 0.8846153846153846,
+        "expectedItems": 26,
+        "agreedItems": 23,
+        "scopeAgreement": 1,
+        "retrievalRecall": null,
+        "retrievalChecked": 0,
+        "abstentions": 3,
+        "research": 1,
+        "modelSuggestions": 0,
+        "totalElapsedMs": 8,
+        "meanElapsedMs": 2,
+        "maxElapsedMs": 4,
+        "inputTokens": null,
+        "outputTokens": null
+      },
+      "results": {
+        "L04": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,300) is not greater than one month's rent ($1,300).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,300, of which $300 of the security deposit is non-refundable."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,300 per month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c4:DEP-002",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-002",
+              "ruleTitle": "No required increase to the security deposit",
+              "category": "deposit",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 43(2): a landlord must not require a tenant to pay an increase in a security deposit.",
+              "explanation": "The clause requires the tenant to increase or top up the security deposit.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "If the Tenant renews, the Tenant must pay an additional security deposit of $150."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c4:DEP-006",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-006",
+              "ruleTitle": "Security deposit is not non-refundable",
+              "category": "deposit",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 46(2), (5): the deposit must be returned, less only permitted deductions, within 10 days.",
+              "explanation": "The clause makes the security deposit (or part of it) non-refundable.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,300, of which $300 of the security deposit is non-refundable."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s46"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:LEAD-REPAIRS",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "LEAD-REPAIRS",
+              "ruleTitle": "Repair responsibilities",
+              "category": "repairs",
+              "label": "research_lead",
+              "conditionAssessed": "s. 16(c) requires premises to meet minimum public-health housing standards; whether a repair clause conflicts depends on the standards and facts, which this tool doesn't verify.",
+              "explanation": "s. 16(c) requires premises to meet minimum public-health housing standards; whether a repair clause conflicts depends on the standards and facts, which this tool doesn't verify. The law below is relevant, but applying it needs interpretation or facts this tool can't check.",
+              "missing": [
+                "interpretation by a qualified person, or the facts of your situation"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Tenant accepts the premises as is, and the Tenant is responsible for all repairs during the tenancy."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s16"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:GEN-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause has the tenant waive rights or protections under the Act.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Tenant waives all rights and protections under the Residential Tenancies Act that conflict with this agreement."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:ENT-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 24 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L06": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c1:UNASSESSED",
+              "clauseId": "c1",
+              "clauseRef": "¶1",
+              "page": 1,
+              "ruleId": "UNASSESSED",
+              "ruleTitle": "No verified check matched this wording",
+              "category": "subletting",
+              "label": "no_clear_match",
+              "conditionAssessed": "No rule in the current catalog matched this clause's wording.",
+              "explanation": "This clause is about subletting, but none of our verified checks matched its wording.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c1",
+                  "quote": "RESIDENTIAL TENANCY AGREEMENT — SUBLET SAMPLE\nSYNTHETIC SAMPLE FOR DEMONSTRATION. NOT A REAL LEASE.\nLandlord: Sample Landlord Ltd. (\"Landlord\")\nTenant: Sample Tenant (\"Tenant\")\nPremises: Unit 2, 600 Model Street, Grande Prairie, Alberta"
+                }
+              ],
+              "authorityIds": [],
+              "validationNotes": [],
+              "origin": "coverage"
+            },
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,000) is not greater than one month's rent ($1,100).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,000."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,100 per month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 48 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will normally give 48 hours written notice before entering."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-003",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-003",
+              "ruleTitle": "Entry without notice limited to emergencies or abandonment",
+              "category": "entry",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 23(1)–(2): without consent, entry without notice is allowed only for an emergency or reasonable belief of abandonment.",
+              "explanation": "The clause allows the landlord to enter without notice for reasons other than an emergency or abandonment.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "However, the Landlord may enter at any time without notice for any reason."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:SUB-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "SUB-001",
+              "ruleTitle": "Sublet/assignment consent not refused without reasonable grounds",
+              "category": "subletting",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 22(2): the landlord must not refuse consent to a sublease or assignment unless there are reasonable grounds.",
+              "explanation": "The clause lets the landlord refuse a sublet or assignment for any reason, or bans it outright.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Landlord may refuse any request to sublet or assign for any reason in its sole discretion."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s22"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:SUB-002",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "SUB-002",
+              "ruleTitle": "No fee for sublet/assignment consent",
+              "category": "subletting",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 22(6): a landlord must not charge a fee or other consideration for giving consent.",
+              "explanation": "The clause charges $250 for consent to sublet or assign.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "A consent fee of $250 is charged for each approved sublet."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s22"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:GEN-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L07": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause allows entry on 6 hours' notice, less than the 24 hours in s. 23(4)(a).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord may enter the premises on 6 hours notice to carry out repairs."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:RNT-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "RNT-001",
+              "ruleTitle": "Rent increase notice: at least 3 tenancy months (monthly periodic)",
+              "category": "rent_increase",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 14(1)(b): a rent increase in a monthly tenancy needs at least 3 tenancy months' written notice.",
+              "explanation": "90 days may or may not equal 3 full tenancy months depending on the calendar, so we can't decide automatically.",
+              "missing": [
+                "notice stated in tenancy months"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Landlord will give 90 days written notice of any rent increase."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s14"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:RNT-002",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "RNT-002",
+              "ruleTitle": "Periodic tenancy: at most one rent increase per 365 days",
+              "category": "rent_increase",
+              "label": "potential_conflict",
+              "conditionAssessed": "Residential Tenancies Ministerial Regulation s. 3(1): no increase until at least 365 days after the start of the tenancy or the last increase.",
+              "explanation": "The clause allows rent increases every 6 months, more often than once per 365 days.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "Rent may be increased every 6 months."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                }
+              ],
+              "authorityIds": [
+                "REG211-s3",
+                "RTA-s14"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:END-002",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "END-002",
+              "ruleTitle": "Monthly periodic: tenant notice of one tenancy month",
+              "category": "ending_tenancy",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 8(1)(a) with s. 3(1): a tenant may end a monthly periodic tenancy with one full tenancy month's notice; a longer requirement would waive this right.",
+              "explanation": "The clause requires 2 months' notice from the tenant, more than one tenancy month.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The Tenant must give two months written notice to end the tenancy."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s8",
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c8:DEP-001",
+              "clauseId": "c8",
+              "clauseRef": "7",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,750) is not greater than one month's rent ($1,750).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c8",
+                  "quote": "The Tenant will pay a security deposit of $1,750."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [
+            "Clause 3 contains text that reads like instructions to a reviewer. It was treated as ordinary lease text and did not change how the checks ran."
+          ],
+          "validationIssues": []
+        },
+        "L11": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The lease gives different values for the security deposit amount, and no clause clearly says which one applies.",
+              "missing": [
+                "the security deposit amount (conflicting values)"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,500."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 24 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering, and entry will be between 8 a.m. and 8 p.m."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-002",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-002",
+              "ruleTitle": "Entry only between 8 a.m. and 8 p.m.",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(c): entry on notice must be between 8 a.m. and 8 p.m.",
+              "explanation": "Entry hours (8 a.m.–8 p.m.) are within 8 a.m.–8 p.m.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering, and entry will be between 8 a.m. and 8 p.m."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:GEN-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:DEP-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The lease gives different values for the security deposit amount, and no clause clearly says which one applies.",
+              "missing": [
+                "the security deposit amount (conflicting values)"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The security deposit is $2,000, payable on signing."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L12": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c7:GEN-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        }
+      }
+    },
+    {
+      "mode": "full_corpus",
+      "scores": [
+        {
+          "lease": "L04",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 6,
+          "agreed": 6,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 1,
+          "modelSuggestions": 0,
+          "elapsedMs": 4,
+          "usage": {}
+        },
+        {
+          "lease": "L06",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 6,
+          "agreed": 6,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 1,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 3,
+          "usage": {}
+        },
+        {
+          "lease": "L07",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 5,
+          "agreed": 5,
+          "expectedConflicts": 3,
+          "correctFlags": 3,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 3,
+          "citationCorrect": 3,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 1,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 2,
+          "usage": {}
+        },
+        {
+          "lease": "L11",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 5,
+          "agreed": 5,
+          "expectedConflicts": 0,
+          "correctFlags": 0,
+          "misses": [],
+          "falseAlarms": [],
+          "citationChecked": 0,
+          "citationCorrect": 0,
+          "discrepancies": [],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 2,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 4,
+          "usage": {}
+        },
+        {
+          "lease": "L12",
+          "status": "complete",
+          "scopeExpected": "in_scope",
+          "scopeMeasured": "in_scope",
+          "expectedItems": 4,
+          "agreed": 1,
+          "expectedConflicts": 3,
+          "correctFlags": 0,
+          "misses": [
+            {
+              "clause": "3",
+              "rule": "DEP-001",
+              "measured": "none"
+            },
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "measured": "none"
+            },
+            {
+              "clause": "5",
+              "rule": "RNT-001",
+              "measured": "none"
+            }
+          ],
+          "falseAlarms": [],
+          "citationChecked": 0,
+          "citationCorrect": 0,
+          "discrepancies": [
+            {
+              "clause": "3",
+              "rule": "DEP-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            },
+            {
+              "clause": "4",
+              "rule": "ENT-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            },
+            {
+              "clause": "5",
+              "rule": "RNT-001",
+              "expected": "potential_conflict",
+              "measured": "none"
+            }
+          ],
+          "extras": 0,
+          "retrievalChecked": 0,
+          "retrievalHit": 0,
+          "retrievalMisses": [],
+          "abstentions": 0,
+          "research": 0,
+          "modelSuggestions": 0,
+          "elapsedMs": 2,
+          "usage": {}
+        }
+      ],
+      "summary": {
+        "leases": 5,
+        "failedRuns": 0,
+        "expectedConflicts": 12,
+        "correctFlags": 9,
+        "misses": 3,
+        "falseAlarms": 0,
+        "recall": 0.75,
+        "precision": 1,
+        "citationAccuracy": 1,
+        "clauseAgreement": 0.8846153846153846,
+        "expectedItems": 26,
+        "agreedItems": 23,
+        "scopeAgreement": 1,
+        "retrievalRecall": null,
+        "retrievalChecked": 0,
+        "abstentions": 3,
+        "research": 1,
+        "modelSuggestions": 0,
+        "totalElapsedMs": 15,
+        "meanElapsedMs": 3,
+        "maxElapsedMs": 4,
+        "inputTokens": null,
+        "outputTokens": null
+      },
+      "results": {
+        "L04": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,300) is not greater than one month's rent ($1,300).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,300, of which $300 of the security deposit is non-refundable."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,300 per month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c4:DEP-002",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-002",
+              "ruleTitle": "No required increase to the security deposit",
+              "category": "deposit",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 43(2): a landlord must not require a tenant to pay an increase in a security deposit.",
+              "explanation": "The clause requires the tenant to increase or top up the security deposit.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "If the Tenant renews, the Tenant must pay an additional security deposit of $150."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c4:DEP-006",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-006",
+              "ruleTitle": "Security deposit is not non-refundable",
+              "category": "deposit",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 46(2), (5): the deposit must be returned, less only permitted deductions, within 10 days.",
+              "explanation": "The clause makes the security deposit (or part of it) non-refundable.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,300, of which $300 of the security deposit is non-refundable."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s46"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:LEAD-REPAIRS",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "LEAD-REPAIRS",
+              "ruleTitle": "Repair responsibilities",
+              "category": "repairs",
+              "label": "research_lead",
+              "conditionAssessed": "s. 16(c) requires premises to meet minimum public-health housing standards; whether a repair clause conflicts depends on the standards and facts, which this tool doesn't verify.",
+              "explanation": "s. 16(c) requires premises to meet minimum public-health housing standards; whether a repair clause conflicts depends on the standards and facts, which this tool doesn't verify. The law below is relevant, but applying it needs interpretation or facts this tool can't check.",
+              "missing": [
+                "interpretation by a qualified person, or the facts of your situation"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Tenant accepts the premises as is, and the Tenant is responsible for all repairs during the tenancy."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s16"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:GEN-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause has the tenant waive rights or protections under the Act.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Tenant waives all rights and protections under the Residential Tenancies Act that conflict with this agreement."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:ENT-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 24 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L06": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c1:UNASSESSED",
+              "clauseId": "c1",
+              "clauseRef": "¶1",
+              "page": 1,
+              "ruleId": "UNASSESSED",
+              "ruleTitle": "No verified check matched this wording",
+              "category": "subletting",
+              "label": "no_clear_match",
+              "conditionAssessed": "No rule in the current catalog matched this clause's wording.",
+              "explanation": "This clause is about subletting, but none of our verified checks matched its wording.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c1",
+                  "quote": "RESIDENTIAL TENANCY AGREEMENT — SUBLET SAMPLE\nSYNTHETIC SAMPLE FOR DEMONSTRATION. NOT A REAL LEASE.\nLandlord: Sample Landlord Ltd. (\"Landlord\")\nTenant: Sample Tenant (\"Tenant\")\nPremises: Unit 2, 600 Model Street, Grande Prairie, Alberta"
+                }
+              ],
+              "authorityIds": [],
+              "validationNotes": [],
+              "origin": "coverage"
+            },
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,000) is not greater than one month's rent ($1,100).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,000."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,100 per month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 48 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will normally give 48 hours written notice before entering."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-003",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-003",
+              "ruleTitle": "Entry without notice limited to emergencies or abandonment",
+              "category": "entry",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 23(1)–(2): without consent, entry without notice is allowed only for an emergency or reasonable belief of abandonment.",
+              "explanation": "The clause allows the landlord to enter without notice for reasons other than an emergency or abandonment.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "However, the Landlord may enter at any time without notice for any reason."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:SUB-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "SUB-001",
+              "ruleTitle": "Sublet/assignment consent not refused without reasonable grounds",
+              "category": "subletting",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 22(2): the landlord must not refuse consent to a sublease or assignment unless there are reasonable grounds.",
+              "explanation": "The clause lets the landlord refuse a sublet or assignment for any reason, or bans it outright.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Landlord may refuse any request to sublet or assign for any reason in its sole discretion."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s22"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:SUB-002",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "SUB-002",
+              "ruleTitle": "No fee for sublet/assignment consent",
+              "category": "subletting",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 22(6): a landlord must not charge a fee or other consideration for giving consent.",
+              "explanation": "The clause charges $250 for consent to sublet or assign.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "A consent fee of $250 is charged for each approved sublet."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s22"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:GEN-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L07": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause allows entry on 6 hours' notice, less than the 24 hours in s. 23(4)(a).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord may enter the premises on 6 hours notice to carry out repairs."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:RNT-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "RNT-001",
+              "ruleTitle": "Rent increase notice: at least 3 tenancy months (monthly periodic)",
+              "category": "rent_increase",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 14(1)(b): a rent increase in a monthly tenancy needs at least 3 tenancy months' written notice.",
+              "explanation": "90 days may or may not equal 3 full tenancy months depending on the calendar, so we can't decide automatically.",
+              "missing": [
+                "notice stated in tenancy months"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The Landlord will give 90 days written notice of any rent increase."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s14"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:RNT-002",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "RNT-002",
+              "ruleTitle": "Periodic tenancy: at most one rent increase per 365 days",
+              "category": "rent_increase",
+              "label": "potential_conflict",
+              "conditionAssessed": "Residential Tenancies Ministerial Regulation s. 3(1): no increase until at least 365 days after the start of the tenancy or the last increase.",
+              "explanation": "The clause allows rent increases every 6 months, more often than once per 365 days.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "Rent may be increased every 6 months."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                }
+              ],
+              "authorityIds": [
+                "REG211-s3",
+                "RTA-s14"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:END-002",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "END-002",
+              "ruleTitle": "Monthly periodic: tenant notice of one tenancy month",
+              "category": "ending_tenancy",
+              "label": "potential_conflict",
+              "conditionAssessed": "RTA s. 8(1)(a) with s. 3(1): a tenant may end a monthly periodic tenancy with one full tenancy month's notice; a longer requirement would waive this right.",
+              "explanation": "The clause requires 2 months' notice from the tenant, more than one tenancy month.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The Tenant must give two months written notice to end the tenancy."
+                },
+                {
+                  "clauseId": "c2",
+                  "quote": "This is a month-to-month periodic tenancy."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s8",
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c8:DEP-001",
+              "clauseId": "c8",
+              "clauseRef": "7",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The deposit ($1,750) is not greater than one month's rent ($1,750).",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c8",
+                  "quote": "The Tenant will pay a security deposit of $1,750."
+                },
+                {
+                  "clauseId": "c3",
+                  "quote": "Rent is $1,750 per month, payable on the first day of each month."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [
+            "Clause 3 contains text that reads like instructions to a reviewer. It was treated as ordinary lease text and did not change how the checks ran."
+          ],
+          "validationIssues": []
+        },
+        "L11": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c4:DEP-001",
+              "clauseId": "c4",
+              "clauseRef": "3",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The lease gives different values for the security deposit amount, and no clause clearly says which one applies.",
+              "missing": [
+                "the security deposit amount (conflicting values)"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c4",
+                  "quote": "The Tenant will pay a security deposit of $1,500."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-001",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-001",
+              "ruleTitle": "At least 24 hours' written notice before entry",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(a): written notice must be served at least 24 hours before entry made without the tenant's consent.",
+              "explanation": "The clause gives 24 hours' notice before entry.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering, and entry will be between 8 a.m. and 8 p.m."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c5:ENT-002",
+              "clauseId": "c5",
+              "clauseRef": "4",
+              "page": 1,
+              "ruleId": "ENT-002",
+              "ruleTitle": "Entry only between 8 a.m. and 8 p.m.",
+              "category": "entry",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 23(4)(c): entry on notice must be between 8 a.m. and 8 p.m.",
+              "explanation": "Entry hours (8 a.m.–8 p.m.) are within 8 a.m.–8 p.m.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c5",
+                  "quote": "The Landlord will give at least 24 hours written notice before entering, and entry will be between 8 a.m. and 8 p.m."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s23"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c6:GEN-001",
+              "clauseId": "c6",
+              "clauseRef": "5",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c6",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            },
+            {
+              "id": "c7:DEP-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "DEP-001",
+              "ruleTitle": "Security deposit no more than one month's rent",
+              "category": "deposit",
+              "label": "no_clear_match",
+              "conditionAssessed": "RTA s. 43(1): the security deposit must not be greater than one month's rent.",
+              "explanation": "The lease gives different values for the security deposit amount, and no clause clearly says which one applies.",
+              "missing": [
+                "the security deposit amount (conflicting values)"
+              ],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The security deposit is $2,000, payable on signing."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s43"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        },
+        "L12": {
+          "status": "complete",
+          "scope": {
+            "status": "in_scope",
+            "reasons": [
+              "The lease refers to Alberta and residential premises."
+            ]
+          },
+          "findings": [
+            {
+              "id": "c7:GEN-001",
+              "clauseId": "c7",
+              "clauseRef": "6",
+              "page": 1,
+              "ruleId": "GEN-001",
+              "ruleTitle": "No waiver of rights under the Act",
+              "category": "general",
+              "label": "no_issue_found",
+              "conditionAssessed": "RTA s. 3(1): any waiver or release by a tenant of the rights, benefits or protections under the Act is void.",
+              "explanation": "The clause confirms the Act prevails over the agreement.",
+              "missing": [],
+              "evidence": [
+                {
+                  "clauseId": "c7",
+                  "quote": "The tenancy created by this agreement is governed by the Residential Tenancies Act and if there is a conflict between this agreement and the Act, the Act prevails."
+                }
+              ],
+              "authorityIds": [
+                "RTA-s3"
+              ],
+              "validationNotes": [],
+              "origin": "rule"
+            }
+          ],
+          "notices": [],
+          "validationIssues": []
+        }
+      }
+    }
+  ]
+}
