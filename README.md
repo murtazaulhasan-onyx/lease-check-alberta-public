@@ -133,8 +133,18 @@ Bundled index: `corpus-2026-11-20.1`. Dates below describe the official consolid
 ## Licence
 **Not yet chosen. Pending team decision.** Until a licence is added, all rights are reserved by the authors.
 
-## Team contribution statement
+## Team Contribution Statement
 
-**Project team:** Nicholas Jensen, Michalina Anikiej, Mathilde Delcourt, Melvin Sabu, Murtaza Ul hasan, and Nafis Ahmed.
+Created for the final project in ENTI 633: Generative AI & Prompting, Haskayne School of Business MBA, under Professor Andishe Ashjari, PhD. Lease Check was designed, built, and evaluated as a collaborative effort, with each team member leading the focus areas below:
 
-The team will confirm individual contributions in the submission statement.
+**Murtaza Ul hasan**: Product Lead & Builder-in-chief
+
+**Nicholas Jensen**: Integration Lead
+
+**Melvin Sabu**: Risk Lead
+
+**Michalina Anikiej**: Story Lead
+
+**Mathilde Delcourt**: Test Lead
+
+**Nafis Ahmed**: Research Lead
